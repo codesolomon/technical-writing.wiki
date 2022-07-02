@@ -11,3 +11,5 @@ Here's my documentation
 
 
 ![This is my github profile](https://github.com/codesolomon/Technical-writing/blob/main/gitprofile%20(1)%20(1).jpg)
+
+[solomonkalejaiye@gmail.com](mailto:solomonkalejaiye@gmail.com)
