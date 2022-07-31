@@ -1,6 +1,7 @@
-# How To Calculate Numbers For Goods Bought
+# **How To Calculate Numbers For Goods Bought**
 
- ## What calculator app used for:
+
+## What calculator app used for:
 
 An electronic calculator is typically a portable electronic
 device used to perform calculations, ranging from 
@@ -14,6 +15,7 @@ to calculator simple and advanced mathematical functions in a
 beautifully designed app at any given point in time.
 
  ## How to sum using calculator app
+
 To calculate:
 Open the calculator app by clicking on it icon.
 Press one(1) since you bought a cup of coffee for 1$
